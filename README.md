@@ -5,6 +5,7 @@ the site at https://manuals.positron3d.com: one folder per interactive assembly 
 | manual | address | source |
 |---|---|---|
 | Positron V3.2 | https://manuals.positron3d.com/positron-32/ | https://github.com/erikbuild/positron32-interactive-manual |
+| Prusawire 2026.R1 | https://manuals.positron3d.com/prusawire-r1/ | https://github.com/erikbuild/prusawire-interactive-manual |
 
 ## how the site is put together
 
